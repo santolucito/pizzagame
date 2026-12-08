@@ -19,10 +19,10 @@ CFG.PIZZACOINS = {
     { id: 'icecream-roof', area: 'town', x: 1140, y: 232, roof: 'icecream', note: 'on the ice cream shop roof (land the helicopter)' },
     // ---- Construction Town
     { id: 'site-house', area: 'site', x: 2995, y: 360, note: 'inside the future Pizza #2' },
-    { id: 'site-track', area: 'site', x: 2800, y: 1185, note: 'in the middle of the dirt track' },
-    { id: 'site-factory', area: 'site', x: 4470, y: 1270, note: 'in the far corner of the concrete factory' },
+    { id: 'site-track', area: 'site', x: 3187, y: 1185, note: 'on the grass in the middle of the dirt track' },
+    { id: 'site-factory', area: 'site', x: 4274, y: 1180, note: 'between the two concrete mixers at the factory' },
     // ---- the City
-    { id: 'city-gardens-west', area: 'city', x: 4630, y: 1080, note: 'west end of Riverside Gardens' },
+    { id: 'city-gardens-west', area: 'city', x: 4745, y: 1012, note: 'west end of Riverside Gardens, by the bench' },
     { id: 'city-square-tree', area: 'city', x: 5510, y: 445, note: 'by a tree in Pizza Square' },
     { id: 'city-car-lot', area: 'city', x: 5125, y: 705, note: 'in the corner of the sports car lot' },
     // ---- hidden in the island buildings (the jet ski or a sailboat reaches the huts on the little islands)
